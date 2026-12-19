@@ -1,0 +1,1 @@
+javascript:(()=>{fetch('https://raw.githubusercontent.com/supermanone-boop/geofs-aircraft-high-reflection/main/main.js',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.text()}).then(s=>(0,eval)(s)).catch(e=>alert('読み込み失敗: '+e.message))})();
